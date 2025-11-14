@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "multilabel_data"                # PyPI 安装名
+name = "cobra_dataset"                # PyPI 安装名
 version = "0.1.0"
-description = "PyTorch-compatible utilities and wrappers for multilabel datasets."
+description = ""
 readme = "README.md"
 license = { text = "MIT" }
 authors = [
@@ -18,10 +18,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/tinchen777/multilabel-data.git"
-Repository = "https://github.com/tinchen777/multilabel-data.git"
-Issues = "https://github.com/tinchen777/multilabel-data.git/issues"
+Homepage = "https://github.com/tinchen777/cobra-dataset.git"
+Repository = "https://github.com/tinchen777/cobra-dataset.git"
+Issues = "https://github.com/tinchen777/cobra-dataset.git/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["multilabel-data*"]
+include = ["cobra_dataset*"]

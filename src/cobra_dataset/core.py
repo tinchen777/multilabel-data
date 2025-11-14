@@ -6,10 +6,10 @@ from torch.utils.data import Dataset
 import pandas as pd
 import numpy as np
 from numpy.typing import NDArray
+from cobra_log import (info, warning, error, trace_exc)
 from typing import (Any, Union, Optional, Literal, Callable, Iterable, overload)
 
 from . import wenger as wg
-from .mylog import (info, warning, error, trace_exc)
 
 
 class DataSet(Dataset):

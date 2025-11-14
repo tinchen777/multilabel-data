@@ -7,11 +7,11 @@ from torch.utils.data import (Dataset, Subset, ConcatDataset)
 import pandas as pd
 import numpy as np
 from numpy.typing import NDArray
+from cobra_log import (info, warning, error, trace_exc)
 from typing import (Any, Union, Optional, Literal, Callable, Iterable, overload)
 
 from . import myath as mth
 from . import wenger as wg
-from .mylog import (info, warning, error, trace_exc)
 
 
 T_D = Union[Dataset[Any], Subset[Any], ConcatDataset[Any], "DataSet", "SubDataSet", "ConcatDataSet", "DatasetBuilder"]

@@ -7,10 +7,10 @@ from torchvision.datasets.folder import default_loader
 # from torch.utils.data import (Dataset, Subset, ConcatDataset)
 import numpy as np
 from numpy.typing import NDArray
+from cobra_log import trace_exc
 from typing import (Any, Union, Optional, Callable, Iterable, TYPE_CHECKING)
 
 from . import wenger as wg
-from .mylog import trace_exc
 
 if TYPE_CHECKING:
     from .builder import DatasetBuilder
