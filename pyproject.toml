@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multilabel_data"                # PyPI 安装名
+version = "0.1.0"
+description = "PyTorch-compatible utilities and wrappers for multilabel datasets."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Your Name", email = "you@example.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "torch"
+]
+
+[project.urls]
+Homepage = "https://github.com/tinchen777/multilabel-data.git"
+Repository = "https://github.com/tinchen777/multilabel-data.git"
+Issues = "https://github.com/tinchen777/multilabel-data.git/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["multilabel-data*"]
